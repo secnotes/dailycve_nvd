@@ -1,8 +1,10 @@
-# Auto-generated reports
-report.html
-docs/report.html
-docs/daily_cve_*.md
-docs/reports/
+# Auto-generated reports (except those in docs which we want to commit)
+/report.html
+
+# Ignore specific temp/output files but allow docs/ subdirectories to be tracked
+docs/*.tmp
+docs/*.temp
+docs/*~
 
 # Environment variables
 .env

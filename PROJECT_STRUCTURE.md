@@ -17,11 +17,10 @@ cvedaily/
 ├── .github/
 │   └── workflows/
 │       └── daily-update.yml     # GitHub Actions workflow
-├── test_collector.py            # Test script for verification
 ├── requirements.txt             # Python dependencies
 ├── .env.example                 # Example environment file
 ├── README.md                   # Project documentation
-└── report.html                 # Daily HTML report (generated)
+└── index.html                 # Daily HTML report (generated)
 ```
 
 ## Components
@@ -65,5 +64,5 @@ High-risk vulnerabilities are identified by meeting ANY of these criteria:
 
 ## Reports
 
-- **HTML Report** (`report.html`): Daily dashboard-style view
+- **HTML Report** (`index.html`): Daily dashboard-style view
 - **Markdown Archives** (`reports/[year]/daily_cve_[date].md`): Historical records by year

@@ -94,15 +94,10 @@ export OPENAI_API_KEY=your_api_key_here
 python src/main.py
 ```
 
-### Test Script
-```bash
-# Run the test script
-python test_collector.py
-```
 
 ## Output Files
 
-- `report.html`: Current day's high-risk CVEs in HTML format (rich UI with metrics and interactive filters)
+- `index.html`: Current day's high-risk CVEs in HTML format (rich UI with metrics and interactive filters)
 - `reports/YYYY/daily_cve_YYYYMMDD.md`: Daily Markdown archives organized by year
 - Generated reports include:
   - CVE identifier (e.g., CVE-2023-1234)

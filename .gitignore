@@ -1,5 +1,5 @@
 # Auto-generated reports (except those in docs which we want to commit)
-/report.html
+/index.html
 
 # Ignore specific temp/output files but allow docs/ subdirectories to be tracked
 docs/*.tmp

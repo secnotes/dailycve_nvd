@@ -26,21 +26,25 @@ daily-cve-nvd/
 │   └── main.py                   # Main entry point
 ├── docs/                         # Documentation and reports
 │   ├── daily_cve_[date].md       # Daily markdown reports
-│   ├── report.html               # Daily HTML report
+│   ├── index.html               # Daily HTML report
 │   └── reports/                  # Archived reports by year
 │       └── [year]/               # Yearly subdirectories
 │           └── daily_cve_[date].md # Daily markdown reports
 ├── .github/
 │   └── workflows/
 │       └── daily-update.yml      # GitHub Actions workflow
-├── test_collector.py             # Test script for verification
 ├── requirements.txt              # Python dependencies
 ├── PROJECT_STRUCTURE.md          # Project structure documentation
 ├── USAGE.md                      # Usage instructions
 ├── clean.sh                      # Cleanup script
 ├── LICENSE                       # License information
 ├── .env.example                  # Environment configuration example
-└── report.html                   # Daily HTML report (runtime generated)
+└── docs/                         # Documentation and reports
+    ├── daily_cve_[date].md       # Daily markdown reports
+    ├── index.html                # Daily HTML report
+    └── reports/                  # Archived reports by year
+        └── [year]/               # Yearly subdirectories
+            └── daily_cve_[date].md # Daily markdown reports
 ```
 
 ## ⚙️ Setup
@@ -99,7 +103,7 @@ The system supports AI-enhanced vulnerability descriptions using OpenAI. To enab
 ## 📈 Output Files
 
 After execution, the system generates:
-- `docs/report.html`: Interactive dashboard-style report with filtering capabilities
+- `docs/index.html`: Interactive dashboard-style report with filtering capabilities
 - `docs/daily_cve_[date].md`: Latest daily markdown report
 - `docs/reports/[year]/daily_cve_[date].md`: Markdown archive of daily findings organized by year
 

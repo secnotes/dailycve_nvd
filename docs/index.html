@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daily CVE Report on NVD - 2026-03-01</title>
+    <title>Daily CVE Report on NVD - 2026-03-02</title>
     <style>
         :root {
             --primary-color: #d32f2f;
@@ -459,21 +459,21 @@
     <div class="container">
         <div class="main-content">
             <header>
-                <h1>🔍 Daily CVE Report on NVD - 2026-03-01</h1>
+                <h1>🔍 Daily CVE Report on NVD - 2026-03-02</h1>
                 <p>High-Risk Vulnerabilities Collected from Multiple Sources</p>
             </header>
 
             <div class="summary-box">
                 <h2>📊 Summary</h2>
-                <p><strong>Report Generated:</strong> 2026-03-01 03:15:37</p>
+                <p><strong>Report Generated:</strong> 2026-03-02 02:46:15</p>
 
                 <div class="summary-stats">
                     <div class="stat-card" onclick="applySingleFilter('all')">
-                        <div class="stat-number">23</div>
+                        <div class="stat-number">8</div>
                         <div>Total Vulnerabilities</div>
                     </div>
                     <div class="stat-card" onclick="applySingleFilter('high-risk')">
-                        <div class="stat-number">23</div>
+                        <div class="stat-number">8</div>
                         <div>High Risk (CVSS > 7.0)</div>
                     </div>
                     <div class="stat-card" onclick="toggleStatusFilter('cisa')">
@@ -490,20 +490,20 @@
             
                 <div class="cve-grid" id="cve-grid">
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_3377"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3400"
                          data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
                          data-modified="False"
                          data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-3377</div>
+                            <div class="cve-id">CVE-2026-3400</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                A vulnerability was detected in Tenda F453 1.0.0.3. Affected by this issue is the function fromSafeUrlFilter of the file /goform/SafeUrlFilter. Performing a manipulation of the argument page results in buffer overflow. The attack can be initiated remotely. The exploit is now public and may be used.
+                                A security flaw has been discovered in Tenda AC15 up to 15.13.07.13. Affected by this issue is some unknown functionality of the file /goform/TextEditingConversion. The manipulation of the argument wpapsk_crypto2_4g results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks.
                             </div>
 
                             
@@ -528,10 +528,63 @@
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3377" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3400" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3377" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3400" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-03-02
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3399"
+                         data-cvss="8.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-3399</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability was identified in Tenda F453 1.0.0.3. Affected by this vulnerability is the function fromGstDhcpSetSer of the file /goform/GstDhcpSetSer of the component httpd. The manipulation of the argument dips leads to buffer overflow. The attack may be initiated remotely. The exploit is publicly available and might be used.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3399" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3399" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
@@ -543,20 +596,20 @@
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_3376"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3398"
                          data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
                          data-modified="False"
                          data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-3376</div>
+                            <div class="cve-id">CVE-2026-3398</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                A security vulnerability has been detected in Tenda F453 1.0.0.3. Affected by this vulnerability is the function fromSafeMacFilter of the file /goform/SafeMacFilter. Such manipulation of the argument page leads to buffer overflow. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.
+                                A vulnerability was determined in Tenda F453 1.0.0.3. Affected is the function fromAdvSetWan of the file /goform/AdvSetWan of the component httpd. Executing a manipulation of the argument wanmode/PPPOEPassword can lead to buffer overflow. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.
                             </div>
 
                             
@@ -581,41 +634,41 @@
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3376" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3398" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3376" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3398" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-28
+                                <strong>Published:</strong> 2026-03-01
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_28562"
-                         data-cvss="8.2"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3395"
+                         data-cvss="7.3"
                          data-epss="0"
                          data-cisa="false"
                          data-modified="False"
-                         data-vendors="wordpress">
+                         data-vendors="hp">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-28562</div>
+                            <div class="cve-id">CVE-2026-3395</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                wpForo 2.4.14 contains an unauthenticated SQL injection vulnerability in Topics::get_topics() where the ORDER BY clause relies on ineffective esc_sql() sanitization on unquoted identifiers. Attackers exploit the wpfob parameter with CASE WHEN payloads to perform blind boolean extraction of credentials from the WordPress database.
+                                A flaw has been found in MaxSite CMS up to 109.1. This impacts the function eval of the file application/maxsite/admin/plugins/editor_markitup/preview-ajax.php of the component MarkItUp Preview AJAX Endpoint. Executing a manipulation can lead to code injection. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 109.2 will fix this issue. This patch is called 08937a3c5d672a242d68f53e9fccf8a748820ef3. You should upgrade the affected component. The code maintainer was informed beforehand about the issues. He reacted very fast and highly professional.
                             </div>
 
                             
                             <div class="cve-metrics">
                                 
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.2)">🛡️ CVSS: 8.2</span>
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.3)">🛡️ CVSS: 7.3</span>
                                 
 
                                 
@@ -633,128 +686,6 @@
                             
                             <div class="cve-vendors">
                                 <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-28562" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-28562" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2025_13673"
-                         data-cvss="7.5"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="False"
-                         data-vendors="wordpress">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2025-13673</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                The Tutor LMS – eLearning and online course solution plugin for WordPress is vulnerable to SQL Injection via the &amp;#x27;coupon_code&amp;#x27; parameter in all versions up to, and including, 3.9.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query.  This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. NOTE: This vulnerability was partially mitigated in versions 3.9.4 and 3.9.6.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-13673" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-13673" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2471"
-                         data-cvss="7.5"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="False"
-                         data-vendors="wordpress,hp">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2471</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                The WP Mail Logging plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.15.0 via deserialization of untrusted input from the email log message field. This is due to the `BaseModel` class constructor calling `maybe_unserialize()` on all properties retrieved from the database without validation. This makes it possible for unauthenticated attackers to inject a PHP Object by submitting a double-serialized payload through any public-facing form that sends email (e.g., Contact Form 7). When the email is logged and subsequently viewed by an administrator, the malicious payload is deserialized into an arbitrary PHP object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
                                 
                                 <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
                                 
@@ -763,556 +694,41 @@
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2471" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3395" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2471" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3395" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-28
+                                <strong>Published:</strong> 2026-03-01
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2791"
-                         data-cvss="9.8"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3380"
+                         data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
+                         data-modified="False"
+                         data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2791</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Mitigation bypass in the Networking: Cache component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2791" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2791" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2788"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2788</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Incorrect boundary conditions in the Audio/Video: GMP component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2788" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2788" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2784"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2784</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Mitigation bypass in the DOM: Security component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2784" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2784" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2779"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2779</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Incorrect boundary conditions in the Networking: JAR component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2779" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2779" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2778"
-                         data-cvss="10.0"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2778</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Sandbox escape due to incorrect boundary conditions in the DOM: Core &amp;amp; HTML component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(10.0)">🛡️ CVSS: 10.0</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2778" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2778" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2776"
-                         data-cvss="10.0"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2776</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Sandbox escape due to incorrect boundary conditions in the Telemetry component in External Software. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(10.0)">🛡️ CVSS: 10.0</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2776" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2776" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2775"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2775</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Mitigation bypass in the DOM: HTML Parser component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2775" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2775" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2025_69971"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="frangoteam">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2025-69971</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                FUXA v1.2.7 contains a hard-coded credential vulnerability in server/api/jwt-helper.js. The application uses a hard-coded secret key to sign and verify JWT Tokens. This allows remote attackers to forge valid admin tokens and bypass authentication to gain full administrative access.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('frangoteam')">frangoteam</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-69971" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-69971" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-03
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2025_69421"
-                         data-cvss="7.5"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="openssl">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2025-69421</div>
+                            <div class="cve-id">CVE-2026-3380</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                Issue summary: Processing a malformed PKCS#12 file can trigger a NULL pointer
-dereference in the PKCS12_item_decrypt_d2i_ex() function.
-
-Impact summary: A NULL pointer dereference can trigger a crash which leads to
-Denial of Service for an application processing PKCS#12 files.
-
-The PKCS12_item_decrypt_d2i_ex() function does not check whether the oct
-parameter is NULL before dereferencing it. When called from
-PKCS12_unpack_p7encdata() with a malformed PKCS#12 file, this parameter can
-be NULL, causing a crash. The vulnerability is limited to Denial of Service
-and cannot be escalated to achieve code execution or memory disclosure.
-
-Exploiting this issue requires an attacker to provide a malformed PKCS#12 file
-to an application that processes it. For that reason the issue was assessed as
-Low severity according to our Security Policy.
-
-The FIPS modules in 3.6, 3.5, 3.4, 3.3 and 3.0 are not affected by this issue,
-as the PKCS#12 implementation is outside the OpenSSL FIPS module boundary.
-
-OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
+                                A vulnerability was found in Tenda F453 1.0.0.3. This issue affects the function frmL7ImForm of the file /goform/L7Im. The manipulation of the argument page results in buffer overflow. The attack may be launched remotely. The exploit has been made public and could be used.
                             </div>
 
                             
                             <div class="cve-metrics">
                                 
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
                                 
 
                                 
@@ -1320,61 +736,52 @@ OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
                             </div>
                             
 
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('openssl')">openssl</span>
-                                
-                            </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-69421" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3380" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-69421" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3380" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-01-27
-                                
-                                | <strong>Modified:</strong> 2026-02-28
+                                <strong>Published:</strong> 2026-03-01
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2025_66374"
-                         data-cvss="7.8"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3379"
+                         data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="cyberark">
+                         data-modified="False"
+                         data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2025-66374</div>
+                            <div class="cve-id">CVE-2026-3379</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                CyberArk Endpoint Privilege Manager Agent through 25.10.0 allows a local user to achieve privilege escalation through policy elevation of an Administration task.
+                                A vulnerability has been found in Tenda F453 1.0.0.3. This vulnerability affects the function fromSetIpBind of the file /goform/SetIpBind. The manipulation of the argument page leads to buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.
                             </div>
 
                             
                             <div class="cve-metrics">
                                 
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
                                 
 
                                 
@@ -1382,61 +789,52 @@ OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
                             </div>
                             
 
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('cyberark')">cyberark</span>
-                                
-                            </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-66374" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3379" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-66374" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3379" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-03
-                                
-                                | <strong>Modified:</strong> 2026-02-28
+                                <strong>Published:</strong> 2026-03-01
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2024_26480"
-                         data-cvss="7.5"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_3378"
+                         data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="statping-ng">
+                         data-modified="False"
+                         data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2024-26480</div>
+                            <div class="cve-id">CVE-2026-3378</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                An issue in Statping-ng v.0.91.0 allows an attacker to obtain sensitive information via a crafted request to the admin parameter.
+                                A flaw has been found in Tenda F453 1.0.0.3. This affects the function fromqossetting of the file /goform/qossetting. Executing a manipulation of the argument qos can lead to buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.
                             </div>
 
                             
                             <div class="cve-metrics">
                                 
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
                                 
 
                                 
@@ -1444,408 +842,27 @@ OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
                             </div>
                             
 
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('statping-ng')">statping-ng</span>
-                                
-                            </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-26480" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3378" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-26480" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3378" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-11
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2773"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2773</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Incorrect boundary conditions in the Web Audio component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2773" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2773" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2766"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2766</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Use-after-free in the JavaScript Engine: JIT component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2766" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2766" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2765"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2765</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Use-after-free in the JavaScript Engine component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2765" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2765" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2764"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2764</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                JIT miscompilation, use-after-free in the JavaScript Engine: JIT component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2764" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2764" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2763"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2763</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Use-after-free in the JavaScript Engine component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 115.33, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2763" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2763" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_2762"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="mozilla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-2762</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Integer overflow in the JavaScript: Standard Library component. This vulnerability affects Firefox &amp;lt; 148, Firefox ESR &amp;lt; 140.8, Thunderbird &amp;lt; 148, and Thunderbird &amp;lt; 140.8.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('mozilla')">mozilla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2762" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-2762" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-02-24
-                                
-                                | <strong>Modified:</strong> 2026-02-28
+                                <strong>Published:</strong> 2026-03-01
                                 
                             </div>
                         </div>
@@ -1925,8 +942,8 @@ OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
                 <ul class="filter-list">
                     <li class="filter-item" id="filter-cisa" onclick="toggleStatusFilter('cisa')">In CISA KEV (1)</li>
                     <li class="filter-item" id="filter-epss" onclick="toggleStatusFilter('epss')">High EPSS (>0.10) (0)</li>
-                    <li class="filter-item" id="filter-modified" onclick="toggleStatusFilter('modified')">Recently Modified (18)</li>
-                    <li class="filter-item" id="filter-published" onclick="toggleStatusFilter('published')">Newly Published (5)</li>
+                    <li class="filter-item" id="filter-modified" onclick="toggleStatusFilter('modified')">Recently Modified (1)</li>
+                    <li class="filter-item" id="filter-published" onclick="toggleStatusFilter('published')">Newly Published (7)</li>
                 </ul>
             </div>
 
@@ -1937,36 +954,12 @@ OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
                     
                     <li class="filter-item" id="filter-vendor-adobe" onclick="toggleVendorFilter('adobe')" style="display:block;">adobe (1)</li>
                     
-                    <li class="filter-item" id="filter-vendor-cyberark" onclick="toggleVendorFilter('cyberark')" style="display:block;">cyberark (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-frangoteam" onclick="toggleVendorFilter('frangoteam')" style="display:block;">frangoteam (1)</li>
-                    
                     <li class="filter-item" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:block;">hp (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-mozilla" onclick="toggleVendorFilter('mozilla')" style="display:block;">mozilla (13)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-openssl" onclick="toggleVendorFilter('openssl')" style="display:block;">openssl (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-statping_ng" onclick="toggleVendorFilter('statping-ng')" style="display:block;">statping-ng (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-wordpress" onclick="toggleVendorFilter('wordpress')" style="display:block;">wordpress (3)</li>
                     
                     
                     <li class="filter-item extra-vendor" id="filter-vendor-adobe" onclick="toggleVendorFilter('adobe')" style="display:none;">adobe (1)</li>
                     
-                    <li class="filter-item extra-vendor" id="filter-vendor-cyberark" onclick="toggleVendorFilter('cyberark')" style="display:none;">cyberark (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-frangoteam" onclick="toggleVendorFilter('frangoteam')" style="display:none;">frangoteam (1)</li>
-                    
                     <li class="filter-item extra-vendor" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:none;">hp (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-mozilla" onclick="toggleVendorFilter('mozilla')" style="display:none;">mozilla (13)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-openssl" onclick="toggleVendorFilter('openssl')" style="display:none;">openssl (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-statping_ng" onclick="toggleVendorFilter('statping-ng')" style="display:none;">statping-ng (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-wordpress" onclick="toggleVendorFilter('wordpress')" style="display:none;">wordpress (3)</li>
                     
                 </ul>
                 
@@ -2361,7 +1354,7 @@ OpenSSL 3.6, 3.5, 3.4, 3.3, 3.0, 1.1.1 and 1.0.2 are vulnerable to this issue.
                     item.style.display = 'none';
                 });
 
-                showMoreBtn.textContent = 'Show More Vendors (-11 more)';
+                showMoreBtn.textContent = 'Show More Vendors (-17 more)';
                 moreVendorsShown = false;
             }
         }

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daily CVE Report on NVD - 2026-05-25</title>
+    <title>Daily CVE Report on NVD - 2026-05-26</title>
     <style>
         :root {
             --primary-color: #d32f2f;
@@ -459,21 +459,21 @@
     <div class="container">
         <div class="main-content">
             <header>
-                <h1>🔍 Daily CVE Report on NVD - 2026-05-25</h1>
+                <h1>🔍 Daily CVE Report on NVD - 2026-05-26</h1>
                 <p>High-Risk Vulnerabilities Collected from Multiple Sources</p>
             </header>
 
             <div class="summary-box">
                 <h2>📊 Summary</h2>
-                <p><strong>Report Generated:</strong> 2026-05-25 04:41:14</p>
+                <p><strong>Report Generated:</strong> 2026-05-26 04:15:56</p>
 
                 <div class="summary-stats">
                     <div class="stat-card" onclick="applySingleFilter('all')">
-                        <div class="stat-number">0</div>
+                        <div class="stat-number">8</div>
                         <div>Total Vulnerabilities</div>
                     </div>
                     <div class="stat-card" onclick="applySingleFilter('high-risk')">
-                        <div class="stat-number">0</div>
+                        <div class="stat-number">8</div>
                         <div>High Risk (CVSS > 7.0)</div>
                     </div>
                     <div class="stat-card" onclick="toggleStatusFilter('cisa')">
@@ -488,8 +488,471 @@
             </div>
 
             
-                <div class="no-cves">
-                    <p>✅ No high-risk vulnerabilities detected for 2026-05-25.</p>
+                <div class="cve-grid" id="cve-grid">
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2021_47942"
+                         data-cvss="7.5"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2021-47942</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Home Assistant Community Store (HACS) 1.10.0 contains a path traversal vulnerability that allows unauthenticated attackers to read sensitive files by traversing directories via the /hacsfiles/ endpoint. Attackers can retrieve the .storage/auth file containing user credentials and refresh tokens, then craft valid JWT tokens to gain administrative access to Home Assistant instances.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2021-47942" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-47942" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-05-16
+                                
+                                | <strong>Modified:</strong> 2026-05-18
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2023_54348"
+                         data-cvss="8.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2023-54348</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                ERPGo SaaS 3.9 contains a CSV injection vulnerability that allows authenticated attackers to execute arbitrary code by injecting formula payloads into vendor name fields. Attackers can add malicious formulas like =10+20+cmd|&amp;#x27; /C calc&amp;#x27;!A0 in the vendor creation form, which execute when the exported CSV file is opened in spreadsheet applications.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54348" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-54348" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-05-05
+                                
+                                | <strong>Modified:</strong> 2026-05-05
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_25863"
+                         data-cvss="7.5"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="wordpress,hp">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-25863</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Conditional Fields for Contact Form 7 WordPress plugin through version 2.6.7 contains an uncontrolled resource consumption vulnerability in the Wpcf7cfMailParser class where the hide_hidden_mail_fields_regex_callback() method reads an iteration count directly from user-supplied POST parameters without validation or upper bound enforcement. Unauthenticated attackers can supply an arbitrarily large integer value through the REST API endpoint to cause unbounded loop execution with multiple preg_replace() operations, exhausting server memory and crashing the PHP process.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+                            <div class="cve-vendors">
+                                <strong>/vendors/:</strong>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
+                                
+                            </div>
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-25863" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-25863" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-05-04
+                                
+                                | <strong>Modified:</strong> 2026-05-05
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2020_37002"
+                         data-cvss="9.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2020-37002</div>
+                            <div class="cve-severity severity-critical">Critical</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Ajenti 2.1.36 contains an authentication bypass vulnerability that allows remote attackers to execute arbitrary commands after successful login. Attackers can leverage the /api/terminal/create endpoint to send a netcat reverse shell payload targeting a specified IP and port.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37002" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-37002" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-01-29
+                                
+                                | <strong>Modified:</strong> 2026-04-15
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2025_15620"
+                         data-cvss="8.6"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="ios">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2025-15620</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                HiOS Switch Platform versions 09.1.00 prior to 09.4.05 and 10.3.01 contains a denial-of-service vulnerability in the web interface that allows remote attackers to reboot the affected device by sending a malicious HTTP GET request to a specific endpoint. Attackers can trigger an uncontrolled reboot condition through crafted HTTP requests to cause service disruption and unavailability of the switch.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.6)">🛡️ CVSS: 8.6</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+                            <div class="cve-vendors">
+                                <strong>/vendors/:</strong>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('ios')">ios</span>
+                                
+                            </div>
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-15620" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-15620" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-04-02
+                                
+                                | <strong>Modified:</strong> 2026-04-03
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2024_14033"
+                         data-cvss="7.5"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2024-14033</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Hirschmann Industrial IT products (BAT-R, BAT-F, BAT450-F, BAT867-R, BAT867-F, WLC, BAT Controller Virtual) contain a heap overflow vulnerability in the HiLCOS web interface that allows unauthenticated remote attackers to trigger a denial-of-service condition by sending specially crafted requests to the web interface. Attackers can exploit this heap overflow to crash the affected device and cause service disruption, particularly in configurations where the Public Spot functionality is enabled.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-14033" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-14033" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-04-02
+                                
+                                | <strong>Modified:</strong> 2026-04-03
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2023_7343"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2023-7343</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                HiSecOS web server versions 05.0.00 to 08.3.01 prior to 08.3.02 contains a privilege escalation vulnerability that allows authenticated users with operator or auditor roles to escalate privileges to the administrator role by sending specially crafted packets to the web server. Attackers can exploit this flaw to gain full administrative access to the affected device.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2023-7343" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-7343" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-04-02
+                                
+                                | <strong>Modified:</strong> 2026-04-03
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2023_53888"
+                         data-cvss="8.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="True"
+                         data-vendors="zomp">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2023-53888</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Zomplog 3.9 contains a remote code execution vulnerability that allows authenticated attackers to inject and execute arbitrary PHP code through file manipulation endpoints. Attackers can upload malicious JavaScript files, rename them to PHP, and execute system commands by exploiting the saveE and rename actions in the application.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+                            <div class="cve-vendors">
+                                <strong>/vendors/:</strong>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('zomp')">zomp</span>
+                                
+                            </div>
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2023-53888" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-53888" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2025-12-15
+                                
+                                | <strong>Modified:</strong> 2025-12-24
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
                 </div>
             
         </div>
@@ -500,11 +963,36 @@
                 <ul class="filter-list">
                     <li class="filter-item" id="filter-cisa" onclick="toggleStatusFilter('cisa')">In CISA KEV (0)</li>
                     <li class="filter-item" id="filter-epss" onclick="toggleStatusFilter('epss')">High EPSS (>0.10) (0)</li>
-                    <li class="filter-item" id="filter-modified" onclick="toggleStatusFilter('modified')">Recently Modified (0)</li>
+                    <li class="filter-item" id="filter-modified" onclick="toggleStatusFilter('modified')">Recently Modified (8)</li>
                     <li class="filter-item" id="filter-published" onclick="toggleStatusFilter('published')">Newly Published (0)</li>
                 </ul>
             </div>
 
+            
+            <div class="filter-section">
+                <div class="filter-title">🏢 Filter by Vendor/Product</div>
+                <ul class="filter-list" id="vendor-filter-list">
+                    
+                    <li class="filter-item" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:block;">hp (1)</li>
+                    
+                    <li class="filter-item" id="filter-vendor-ios" onclick="toggleVendorFilter('ios')" style="display:block;">ios (1)</li>
+                    
+                    <li class="filter-item" id="filter-vendor-wordpress" onclick="toggleVendorFilter('wordpress')" style="display:block;">wordpress (1)</li>
+                    
+                    <li class="filter-item" id="filter-vendor-zomp" onclick="toggleVendorFilter('zomp')" style="display:block;">zomp (1)</li>
+                    
+                    
+                    <li class="filter-item extra-vendor" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:none;">hp (1)</li>
+                    
+                    <li class="filter-item extra-vendor" id="filter-vendor-ios" onclick="toggleVendorFilter('ios')" style="display:none;">ios (1)</li>
+                    
+                    <li class="filter-item extra-vendor" id="filter-vendor-wordpress" onclick="toggleVendorFilter('wordpress')" style="display:none;">wordpress (1)</li>
+                    
+                    <li class="filter-item extra-vendor" id="filter-vendor-zomp" onclick="toggleVendorFilter('zomp')" style="display:none;">zomp (1)</li>
+                    
+                </ul>
+                
+            </div>
             
 
         </div>
@@ -895,7 +1383,7 @@
                     item.style.display = 'none';
                 });
 
-                showMoreBtn.textContent = 'Show More Vendors (-19 more)';
+                showMoreBtn.textContent = 'Show More Vendors (-15 more)';
                 moreVendorsShown = false;
             }
         }

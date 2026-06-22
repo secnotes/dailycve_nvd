@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daily CVE Report on NVD - 2026-06-21</title>
+    <title>Daily CVE Report on NVD - 2026-06-22</title>
     <style>
         :root {
             --primary-color: #d32f2f;
@@ -459,21 +459,21 @@
     <div class="container">
         <div class="main-content">
             <header>
-                <h1>🔍 Daily CVE Report on NVD - 2026-06-21</h1>
+                <h1>🔍 Daily CVE Report on NVD - 2026-06-22</h1>
                 <p>High-Risk Vulnerabilities Collected from Multiple Sources</p>
             </header>
 
             <div class="summary-box">
                 <h2>📊 Summary</h2>
-                <p><strong>Report Generated:</strong> 2026-06-21 05:05:57</p>
+                <p><strong>Report Generated:</strong> 2026-06-22 05:16:38</p>
 
                 <div class="summary-stats">
                     <div class="stat-card" onclick="applySingleFilter('all')">
-                        <div class="stat-number">13</div>
+                        <div class="stat-number">21</div>
                         <div>Total Vulnerabilities</div>
                     </div>
                     <div class="stat-card" onclick="applySingleFilter('high-risk')">
-                        <div class="stat-number">13</div>
+                        <div class="stat-number">21</div>
                         <div>High Risk (CVSS > 7.0)</div>
                     </div>
                     <div class="stat-card" onclick="toggleStatusFilter('cisa')">
@@ -490,197 +490,20 @@
             
                 <div class="cve-grid" id="cve-grid">
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_12773"
-                         data-cvss="7.3"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-12773</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                A weakness has been identified in BerriAI litellm up to 1.59.8. Affected is the function UserAPIKeyAuth of the file litellm/proxy/_experimental/mcp_server/auth/user_api_key_auth_mcp.py of the component MCP Proxy. Executing a manipulation can lead to improper authentication. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.3)">🛡️ CVSS: 7.3</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12773" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12773" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-21
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_56345"
-                         data-cvss="8.1"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="hp,edge">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-56345</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                AVideo through 29.0 contains an authorization bypass vulnerability in the Meet plugin&amp;#x27;s uploadRecordedVideo.json.php endpoint that derives the target users_id from the uploaded filename without verification. An attacker with knowledge of the Meet shared secret can craft a malicious file upload with a filename containing an arbitrary users_id to invoke passwordless User-&amp;gt;login() and establish an authenticated session as any user including admin. Attackers can obtain the Meet shared secret through path-traversal vulnerabilities or timing attacks against checkToken.json.php, then POST a crafted file to uploadRecordedVideo.json.php with a filename like &amp;#x27;1-anything.mp4&amp;#x27; to hijack admin sessions and gain full account takeover.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.1)">🛡️ CVSS: 8.1</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('edge')">edge</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56345" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56345" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_56341"
-                         data-cvss="7.5"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="paypal,hp">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2026-56341</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                AVideo through version 26.0 contains multiple unauthenticated list.json.php endpoints in payment plugins lacking authorization checks, exposing PayPal tokens, Authorize.Net webhooks, and Bitcoin transaction records. Unauthenticated attackers can retrieve all payment transaction data including agreement IDs, user financial records, and API responses via direct GET requests to vulnerable endpoints.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('paypal')">paypal</span>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56341" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56341" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_56340"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12806"
                          data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
+                         data-modified="False"
                          data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-56340</div>
+                            <div class="cve-id">CVE-2026-12806</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                vLLM versions &amp;gt;= 0.10.2 and &amp;lt; 0.13.0 are missing sparse tensor validation in multimodal embeddings processing. Because PyTorch disables sparse tensor invariant checks by default, an attacker can submit crafted embedding requests with malformed (negative or out-of-bounds) tensor indices, when the prompt-embeds feature is enabled, to trigger crashes or resource exhaustion (denial of service), with potential for out-of-bounds/write-what-where memory corruption. This continues CVE-2025-62164, whose prior fix only disabled the feature by default rather than addressing the root cause.
+                                A vulnerability has been found in Edimax BR-6478AC V2 1.23. The impacted element is the function formWlSiteSurvey of the file /goform/formWlSiteSurvey of the component POST Request Handler. The manipulation of the argument selSSID leads to buffer overflow. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
                             </div>
 
                             
@@ -694,7 +517,7 @@
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
@@ -705,41 +528,41 @@
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56340" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12806" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56340" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12806" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
+                                <strong>Published:</strong> 2026-06-21
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_5366"
-                         data-cvss="9.9"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56397"
+                         data-cvss="9.6"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="">
+                         data-modified="False"
+                         data-vendors="meta">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-5366</div>
+                            <div class="cve-id">CVE-2026-56397</div>
                             <div class="cve-severity severity-critical">Critical</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                Prefect version 3.6.23 is vulnerable to remote code execution due to improper handling of user-controlled input in the `GitRepository` storage class. The `commit_sha` parameter, which is passed to git commands, lacks validation and does not include a `--` separator to distinguish user input from git flags. This allows attackers to inject arbitrary git flags, such as `--upload-pack`, enabling execution of external programs. Additionally, the `directories` parameter can be exploited to inject git flags during sparse-checkout operations. These vulnerabilities allow any user with deployment creation permissions to execute arbitrary commands on worker machines, compromising shared work pools in multi-tenant environments.
+                                SiYuan before v3.6.1 fails to sanitize package metadata and README content in the Bazaar marketplace, allowing malicious package authors to inject arbitrary HTML and JavaScript. Attackers can achieve remote code execution on any user browsing the Bazaar by embedding XSS payloads in package displayName, description, or README fields, exploiting Electron&amp;#x27;s nodeIntegration setting to execute OS commands.
                             </div>
 
                             
                             <div class="cve-metrics">
                                 
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.9)">🛡️ CVSS: 9.9</span>
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.6)">🛡️ CVSS: 9.6</span>
                                 
 
                                 
@@ -747,113 +570,7 @@
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-5366" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5366" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2024_58351"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2024-58351</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Flowise before 2.1.4 allows configuration to be injected into the Chainflow during execution via the overrideConfig option, supported in both the frontend web integration and the backend Prediction API. Because this feature is enabled by default with no allow-list of permitted variables and relies on vm2 for sandboxing, an attacker can abuse it to achieve remote code execution and sandbox escape, denial of service by crashing the server, server-side request forgery, prompt injection, and server variable and data exfiltration. These issues are self-targeted and do not persist to other users.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-58351" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-58351" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2022_50972"
-                         data-cvss="9.8"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="meta,woocommerce,hp">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2022-50972</div>
-                            <div class="cve-severity severity-critical">Critical</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                WooCommerce 7.1.0 contains a remote code execution vulnerability that allows attackers to execute arbitrary PHP code by injecting shell commands through the product-type parameter. Attackers can send requests to the class-wc-meta-box-product-images.php endpoint with unsanitized product-type values to write malicious PHP files to the web root.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.8)">🛡️ CVSS: 9.8</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
@@ -866,50 +583,46 @@
                                 
                                 <span class="cve-vendor-tag" onclick="toggleVendorFilter('meta')">meta</span>
                                 
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('woocommerce')">woocommerce</span>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
-                                
                             </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2022-50972" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56397" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-50972" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56397" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
+                                <strong>Published:</strong> 2026-06-21
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2020_37255"
-                         data-cvss="7.5"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56396"
+                         data-cvss="8.8"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="wordpress">
+                         data-modified="False"
+                         data-vendors="hp">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2020-37255</div>
+                            <div class="cve-id">CVE-2026-56396</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                WordPress Time Capsule Plugin 1.21.16 contains an authentication bypass vulnerability that allows unauthenticated attackers to gain administrative access by sending a crafted POST request with the IWP_JSON_PREFIX header. Attackers can exploit this flaw to obtain valid administrator session cookies and access the WordPress dashboard without providing credentials.
+                                phpMyFAQ before 4.1.4 contains missing authorization vulnerabilities in editUser() and updateUserRights() endpoints that allow authenticated administrators to escalate privileges. Non-SuperAdmin users with edit_user permission can set is_superadmin flag or grant arbitrary rights to escalate to SuperAdmin access.
                             </div>
 
                             
                             <div class="cve-metrics">
                                 
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.5)">🛡️ CVSS: 7.5</span>
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.8)">🛡️ CVSS: 8.8</span>
                                 
 
                                 
@@ -917,7 +630,7 @@
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
@@ -928,42 +641,162 @@
                             <div class="cve-vendors">
                                 <strong>/vendors/:</strong>
                                 
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
                                 
                             </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37255" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56396" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-37255" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56396" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
+                                <strong>Published:</strong> 2026-06-21
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2019_25763"
-                         data-cvss="9.8"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56395"
+                         data-cvss="9.6"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="hp,google,wordpress">
+                         data-modified="False"
+                         data-vendors="meta">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2019-25763</div>
+                            <div class="cve-id">CVE-2026-56395</div>
                             <div class="cve-severity severity-critical">Critical</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                WordPress Ultimate Addons for Beaver Builder 1.2.4.1 contains an authentication bypass vulnerability that allows attackers to gain unauthorized access by exploiting the social media login form functionality. Attackers can submit a POST request to the admin-ajax.php endpoint with the uabb-lf-google-submit action, a valid administrator email address, and a valid nonce to obtain session cookies and authenticate as that user.
+                                SiYuan before v3.6.1 fails to sanitize package metadata and README content in the Bazaar marketplace, allowing malicious package authors to inject arbitrary HTML and JavaScript. Attackers can achieve remote code execution on any user browsing the Bazaar by embedding XSS payloads in package displayName, description, or README fields, exploiting Electron&amp;#x27;s nodeIntegration setting to execute OS commands.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(9.6)">🛡️ CVSS: 9.6</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+                            <div class="cve-vendors">
+                                <strong>/vendors/:</strong>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('meta')">meta</span>
+                                
+                            </div>
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56395" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56395" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56382"
+                         data-cvss="7.2"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="hp">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-56382</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Craft CMS (composer package craftcms/cms) versions &amp;gt;= 5.5.0 and &amp;lt;= 5.9.13 contain a remote code execution vulnerability in the FieldsController::actionRenderCardPreview() method, which passes the fieldLayoutConfig POST parameter directly to Fields::createLayout() without calling Component::cleanseConfig(). An authenticated admin user can inject Yii2 event handlers (e.g., &amp;#x27;on init&amp;#x27; keys) via the fieldLayoutConfig parameter to execute arbitrary PHP code and disclose sensitive information (such as environment variables containing database credentials and CRAFT_SECURITY_KEY). The issue is fixed in version 5.9.14.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.2)">🛡️ CVSS: 7.2</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+                            <div class="cve-vendors">
+                                <strong>/vendors/:</strong>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
+                                
+                            </div>
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56382" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56382" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56265"
+                         data-cvss="9.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="docker">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-56265</div>
+                            <div class="cve-severity severity-critical">Critical</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Crawl4AI before 0.8.7 contains an authentication bypass vulnerability due to a hardcoded default JWT signing key in the Docker API server. Attackers who know the default key can forge valid authentication tokens for any user, bypassing authentication and gaining full access to protected functionality.
                             </div>
 
                             
@@ -977,7 +810,7 @@
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
@@ -988,172 +821,42 @@
                             <div class="cve-vendors">
                                 <strong>/vendors/:</strong>
                                 
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('google')">google</span>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('docker')">docker</span>
                                 
                             </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25763" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56265" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-25763" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56265" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
+                                <strong>Published:</strong> 2026-06-21
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2019_25752"
-                         data-cvss="8.2"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="hp,joomla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2019-25752</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Joomla! Component J-BusinessDirectory 4.9.7 contains an SQL injection vulnerability that allows unauthenticated attackers to execute arbitrary SQL queries by injecting malicious code through the type parameter. Attackers can send GET requests to index.php with the option=com_jbusinessdirectory&amp;amp;task=categories.getCategories parameters and inject UNION-based SQL statements in the type parameter to extract database information including schema names and sensitive data.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.2)">🛡️ CVSS: 8.2</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('joomla')">joomla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25752" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-25752" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-19
-                                
-                                | <strong>Modified:</strong> 2026-06-20
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2019_25749"
-                         data-cvss="7.1"
-                         data-epss="0"
-                         data-cisa="false"
-                         data-modified="True"
-                         data-vendors="joomla">
-                        <div class="cve-header">
-                            <div class="cve-id">CVE-2019-25749</div>
-                            <div class="cve-severity severity-high">High</div>
-                        </div>
-
-                        <div class="cve-body">
-                            <div class="cve-description">
-                                Joomla J-CruisePortal 6.0.4 contains an SQL injection vulnerability that allows authenticated attackers to execute arbitrary SQL queries by injecting malicious code through the guest_adult parameter. Attackers can send POST requests to the cruises endpoint with crafted SQL payloads in the guest_adult parameter to extract sensitive database information or manipulate database records.
-                            </div>
-
-                            
-                            <div class="cve-metrics">
-                                
-                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.1)">🛡️ CVSS: 7.1</span>
-                                
-
-                                
-
-                                
-
-                                
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
-                                
-
-                                
-                            </div>
-                            
-
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('joomla')">joomla</span>
-                                
-                            </div>
-                            
-
-                            <div class="cve-links">
-                                <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25749" target="_blank" class="link-btn">🔍 NVD Details</a>
-                                </div>
-                                <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-25749" target="_blank" class="link-btn">📝 MITRE CVE</a>
-                                </div>
-                                
-                            </div>
-
-                            <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-19
-                                
-                                | <strong>Modified:</strong> 2026-06-20
-                                
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_11912"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56253"
                          data-cvss="7.5"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="wordpress">
+                         data-modified="False"
+                         data-vendors="">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-11912</div>
+                            <div class="cve-id">CVE-2026-56253</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                The Simple File List plugin for WordPress is vulnerable to arbitrary file modification due to insufficient authorization checks in all versions up to, and including, 6.3.7. This makes it possible for unauthenticated attackers to delete and modify files on the serve. This vulnerability is exploitable even when the administrator has not enabled the AllowFrontManage setting, because the is_admin() check unconditionally short-circuits the guard before that setting is evaluated.
+                                Capgo before 12.128.2 contains an improper access control vulnerability in the public.get_org_members RPC function that allows unauthenticated attackers to enumerate organization members. Attackers can invoke the endpoint using only the public sb_publishable_* key and an organization UUID to retrieve sensitive member information including email addresses, user IDs, roles, and pending invitations.
                             </div>
 
                             
@@ -1167,53 +870,46 @@
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
                             </div>
                             
 
-                            
-                            <div class="cve-vendors">
-                                <strong>/vendors/:</strong>
-                                
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
-                                
-                            </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-11912" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56253" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11912" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56253" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
+                                <strong>Published:</strong> 2026-06-21
                                 
                             </div>
                         </div>
                     </div>
                     
-                    <div class="cve-card filtered-in" id="cve-CVE_2026_11911"
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56242"
                          data-cvss="7.5"
                          data-epss="0"
                          data-cisa="false"
-                         data-modified="True"
-                         data-vendors="hp,wordpress">
+                         data-modified="False"
+                         data-vendors="oracle">
                         <div class="cve-header">
-                            <div class="cve-id">CVE-2026-11911</div>
+                            <div class="cve-id">CVE-2026-56242</div>
                             <div class="cve-severity severity-high">High</div>
                         </div>
 
                         <div class="cve-body">
                             <div class="cve-description">
-                                The Simple File List plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the eeSFL_DeleteFile function in all versions up to, and including, 6.3.7. This makes it possible for unauthenticated attackers to delete arbitrary files on the server, which can easily lead to remote code execution when the right file is deleted (such as wp-config.php). The simplefilelist_edit_job AJAX action is registered via wp_ajax_nopriv_, making it accessible without authentication, and the is_admin() guard that would otherwise restrict access is bypassed because is_admin() always returns true for requests to the admin-ajax.php endpoint.
+                                Capgo before 12.128.2 contains an unauthenticated security definer RPC function get_identity_apikey_only that returns the owning user_id for supplied API keys, creating an API key validity oracle and user identity disclosure primitive. Attackers can call this endpoint with valid or invalid API keys to confirm key validity and map keys to user identifiers, then chain results into other exposed RPCs like get_orgs_v6 to retrieve organization membership and management email PII.
                             </div>
 
                             
@@ -1227,7 +923,703 @@
                                 
 
                                 
-                                    <span class="metric-tag tag-exp" onclick="toggleStatusFilter('modified')">🔄 Recently Updated</span>
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+                            <div class="cve-vendors">
+                                <strong>/vendors/:</strong>
+                                
+                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('oracle')">oracle</span>
+                                
+                            </div>
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56242" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56242" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_56239"
+                         data-cvss="7.6"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-56239</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                Capgo before 12.128.2 contains a potential privilege escalation vulnerability in the public.apply_usage_overage SECURITY DEFINER function, which performs sensitive billing operations without enforcing internal authorization checks (no validation of auth.uid(), org membership, or check_min_rights). Because the function runs with the owner&amp;#x27;s privileges, it bypasses Row Level Security. If EXECUTE permission is available to the authenticated or anon roles (explicitly or via default privileges), an authenticated user could invoke it via Supabase RPC to manipulate billing data for arbitrary organizations, including unauthorized credit depletion and fraudulent overage event insertion.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.6)">🛡️ CVSS: 7.6</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56239" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56239" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2025_71378"
+                         data-cvss="8.1"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2025-71378</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                picklescan before 0.0.30 fails to detect cProfile.runctx function calls in pickle file reduce methods, allowing attackers to execute arbitrary code. Malicious pickle files bypass picklescan detection and execute remote code when loaded via pickle.load().
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.1)">🛡️ CVSS: 8.1</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71378" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-71378" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2025_71357"
+                         data-cvss="8.1"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2025-71357</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                picklescan before 0.0.30 fails to detect malicious pickle files using idlelib.pyshell.ModifiedInterpreter.runcommand in reduce methods. Attackers can embed undetected code in pickle files that executes remote commands when loaded by victims.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.1)">🛡️ CVSS: 8.1</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71357" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-71357" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2025_71348"
+                         data-cvss="8.1"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2025-71348</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                picklescan before 0.0.28 fails to detect malicious pickle files that invoke torch.utils._config_module.load_config function within reduce methods. Attackers can craft pickle files embedding arbitrary code that evades detection but executes during pickle.load, enabling remote code execution in supply chain attacks.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(8.1)">🛡️ CVSS: 8.1</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-71348" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-71348" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12795"
+                         data-cvss="7.3"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12795</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability was determined in BerriAI litellm up to 1.82.2. This affects the function json.dumps of the file litellm/proxy/management_endpoints/ui_sso.py of the component SSO Debug Flow. Executing a manipulation can lead to missing authentication. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.3)">🛡️ CVSS: 7.3</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12795" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12795" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12786"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12786</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability has been found in Ezbsystems UltraISO Premium Edition up to 9.76. Affected by this issue is some unknown functionality in the library bootpt64.sys of the component Kernel Driver. The manipulation leads to improper access controls. Local access is required to approach this attack. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12786" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12786" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12784"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12784</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A weakness has been identified in IM-Magic Partition Resizer up to 7.9.0. This affects an unknown function in the library MDA_NTDRV.sys of the component Kernel Driver. This manipulation causes improper access controls. The attack requires local access. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12784" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12784" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12782"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12782</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A security flaw has been discovered in EaseUS Partition Master up to 14.5. The impacted element is an unknown function in the library EUEDKEPM.sys of the component Kernel Driver. The manipulation results in improper access controls. The attack requires a local approach. The exploit has been released to the public and may be used for attacks. The affected component should be upgraded. The vendor explains: &amp;quot;We have confirmed that this issue was present only in older versions of the product. Our product has since been updated, and the issue has been resolved in the latest version, so it no longer exists.&amp;quot;
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12782" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12782" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12781"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12781</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability was identified in EaseUS Partition Master up to 14.5. The affected element is an unknown function in the library epmntdrv.sys of the component Kernel Driver. The manipulation leads to improper access controls. The attack needs to be performed locally. The exploit is publicly available and might be used. You should upgrade the affected component. The vendor explains: &amp;quot;We have confirmed that this issue was present only in older versions of the product. Our product has since been updated, and the issue has been resolved in the latest version, so it no longer exists.&amp;quot;
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12781" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12781" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12780"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12780</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability was determined in AOMEI Backupper up to 8.3.0. Impacted is an unknown function in the library amwrtdrv.sys of the component Kernel Driver. Executing a manipulation can lead to improper access controls. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12780" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12780" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12779"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12779</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability was found in AOMEI Dynamic Disk Manager up to 10.10.1. This issue affects some unknown processing in the library ddmdrv.sys of the component Kernel Driver. Performing a manipulation results in improper access controls. The attack must be initiated from a local position. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12779" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12779" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12778"
+                         data-cvss="7.8"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12778</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability has been found in AOMEI Partition Assistant up to 10.10.1. This vulnerability affects unknown code in the library ampa10.sys of the component Kernel Driver. Such manipulation leads to improper access controls. The attack must be carried out locally. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.8)">🛡️ CVSS: 7.8</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
+                                
+
+                                
+                            </div>
+                            
+
+                            
+
+                            <div class="cve-links">
+                                <div class="link-item">
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12778" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                </div>
+                                <div class="link-item">
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12778" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                </div>
+                                
+                            </div>
+
+                            <div class="cve-meta">
+                                <strong>Published:</strong> 2026-06-21
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cve-card filtered-in" id="cve-CVE_2026_12775"
+                         data-cvss="7.3"
+                         data-epss="0"
+                         data-cisa="false"
+                         data-modified="False"
+                         data-vendors="hp">
+                        <div class="cve-header">
+                            <div class="cve-id">CVE-2026-12775</div>
+                            <div class="cve-severity severity-high">High</div>
+                        </div>
+
+                        <div class="cve-body">
+                            <div class="cve-description">
+                                A vulnerability was detected in Montodel House-Rental-Management up to 90010017b81265eb1ef3810268909f7719a33863. Affected by this issue is some unknown functionality of the file /login.php. The manipulation of the argument Username results in sql injection. The attack can be executed remotely. The exploit is now public and may be used. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The vendor was contacted early about this disclosure but did not respond in any way.
+                            </div>
+
+                            
+                            <div class="cve-metrics">
+                                
+                                    <span class="metric-tag tag-cvss" onclick="applySingleFilterByCVSS(7.3)">🛡️ CVSS: 7.3</span>
+                                
+
+                                
+
+                                
+
+                                
+                                    <span class="metric-tag tag-cvss" onclick="toggleStatusFilter('published')">🆕 New Entry</span>
                                 
 
                                 
@@ -1240,23 +1632,21 @@
                                 
                                 <span class="cve-vendor-tag" onclick="toggleVendorFilter('hp')">hp</span>
                                 
-                                <span class="cve-vendor-tag" onclick="toggleVendorFilter('wordpress')">wordpress</span>
-                                
                             </div>
                             
 
                             <div class="cve-links">
                                 <div class="link-item">
-                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-11911" target="_blank" class="link-btn">🔍 NVD Details</a>
+                                    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12775" target="_blank" class="link-btn">🔍 NVD Details</a>
                                 </div>
                                 <div class="link-item">
-                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11911" target="_blank" class="link-btn">📝 MITRE CVE</a>
+                                    <a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12775" target="_blank" class="link-btn">📝 MITRE CVE</a>
                                 </div>
                                 
                             </div>
 
                             <div class="cve-meta">
-                                <strong>Published:</strong> 2026-06-20
+                                <strong>Published:</strong> 2026-06-21
                                 
                             </div>
                         </div>
@@ -1272,8 +1662,8 @@
                 <ul class="filter-list">
                     <li class="filter-item" id="filter-cisa" onclick="toggleStatusFilter('cisa')">In CISA KEV (0)</li>
                     <li class="filter-item" id="filter-epss" onclick="toggleStatusFilter('epss')">High EPSS (>0.10) (0)</li>
-                    <li class="filter-item" id="filter-modified" onclick="toggleStatusFilter('modified')">Recently Modified (13)</li>
-                    <li class="filter-item" id="filter-published" onclick="toggleStatusFilter('published')">Newly Published (0)</li>
+                    <li class="filter-item" id="filter-modified" onclick="toggleStatusFilter('modified')">Recently Modified (0)</li>
+                    <li class="filter-item" id="filter-published" onclick="toggleStatusFilter('published')">Newly Published (21)</li>
                 </ul>
             </div>
 
@@ -1282,38 +1672,22 @@
                 <div class="filter-title">🏢 Filter by Vendor/Product</div>
                 <ul class="filter-list" id="vendor-filter-list">
                     
-                    <li class="filter-item" id="filter-vendor-edge" onclick="toggleVendorFilter('edge')" style="display:block;">edge (1)</li>
+                    <li class="filter-item" id="filter-vendor-docker" onclick="toggleVendorFilter('docker')" style="display:block;">docker (1)</li>
                     
-                    <li class="filter-item" id="filter-vendor-google" onclick="toggleVendorFilter('google')" style="display:block;">google (1)</li>
+                    <li class="filter-item" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:block;">hp (3)</li>
                     
-                    <li class="filter-item" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:block;">hp (6)</li>
+                    <li class="filter-item" id="filter-vendor-meta" onclick="toggleVendorFilter('meta')" style="display:block;">meta (2)</li>
                     
-                    <li class="filter-item" id="filter-vendor-joomla" onclick="toggleVendorFilter('joomla')" style="display:block;">joomla (2)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-meta" onclick="toggleVendorFilter('meta')" style="display:block;">meta (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-paypal" onclick="toggleVendorFilter('paypal')" style="display:block;">paypal (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-woocommerce" onclick="toggleVendorFilter('woocommerce')" style="display:block;">woocommerce (1)</li>
-                    
-                    <li class="filter-item" id="filter-vendor-wordpress" onclick="toggleVendorFilter('wordpress')" style="display:block;">wordpress (4)</li>
+                    <li class="filter-item" id="filter-vendor-oracle" onclick="toggleVendorFilter('oracle')" style="display:block;">oracle (1)</li>
                     
                     
-                    <li class="filter-item extra-vendor" id="filter-vendor-edge" onclick="toggleVendorFilter('edge')" style="display:none;">edge (1)</li>
+                    <li class="filter-item extra-vendor" id="filter-vendor-docker" onclick="toggleVendorFilter('docker')" style="display:none;">docker (1)</li>
                     
-                    <li class="filter-item extra-vendor" id="filter-vendor-google" onclick="toggleVendorFilter('google')" style="display:none;">google (1)</li>
+                    <li class="filter-item extra-vendor" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:none;">hp (3)</li>
                     
-                    <li class="filter-item extra-vendor" id="filter-vendor-hp" onclick="toggleVendorFilter('hp')" style="display:none;">hp (6)</li>
+                    <li class="filter-item extra-vendor" id="filter-vendor-meta" onclick="toggleVendorFilter('meta')" style="display:none;">meta (2)</li>
                     
-                    <li class="filter-item extra-vendor" id="filter-vendor-joomla" onclick="toggleVendorFilter('joomla')" style="display:none;">joomla (2)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-meta" onclick="toggleVendorFilter('meta')" style="display:none;">meta (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-paypal" onclick="toggleVendorFilter('paypal')" style="display:none;">paypal (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-woocommerce" onclick="toggleVendorFilter('woocommerce')" style="display:none;">woocommerce (1)</li>
-                    
-                    <li class="filter-item extra-vendor" id="filter-vendor-wordpress" onclick="toggleVendorFilter('wordpress')" style="display:none;">wordpress (4)</li>
+                    <li class="filter-item extra-vendor" id="filter-vendor-oracle" onclick="toggleVendorFilter('oracle')" style="display:none;">oracle (1)</li>
                     
                 </ul>
                 
@@ -1708,7 +2082,7 @@
                     item.style.display = 'none';
                 });
 
-                showMoreBtn.textContent = 'Show More Vendors (-11 more)';
+                showMoreBtn.textContent = 'Show More Vendors (-15 more)';
                 moreVendorsShown = false;
             }
         }
